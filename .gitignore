@@ -1,0 +1,15 @@
+# dependencies
+node_modules/
+
+# build folders
+build/
+dist/
+
+# environment files
+.env
+
+# uploads (if you don’t want to push them)
+backend/uploads/
+
+# logs
+*.log
